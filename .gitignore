@@ -1,0 +1,28 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# whisperX / Python local env and model caches
+.venv
+.venv-*
+.venv-whisperx/
+whisperx-env/
+__pycache__/
+*.pyc
+.cache/
+.huggingface/
+**/huggingface/
+**/torch/
+**/whisperx/
+models/
+*.pt
+*.bin
+*.onnx
+samples/whisperx-test/*.wav
+samples/whisperx-test/*.mp3
+samples/whisperx-test/*.m4a
+!samples/whisperx-test/.gitkeep
